@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authenticate-Sign Up</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+>
+</head>
+<body>
+  
+<form id="form">
+
+    <h1>Create Account</h1>
+    <p class="subtitle">Sign up to get started</p>
+
+    <div class="input-group">
+        <label for="input-firstname">
+            First Name
+        </label>
+
+        <input
+            required
+            type="text"
+            name="firstname"
+            id="input-firstname"
+            placeholder="Enter your first name"
+            autocomplete="given-name"
+        >
+    </div>
+
+    <div class="input-group">
+        <label for="input-lastname">
+            Last Name
+        </label>
+
+        <input
+            required
+            type="text"
+            name="lastname"
+            id="input-lastname"
+            placeholder="Enter your last name"
+            autocomplete="family-name"
+        >
+    </div>
+
+    <div class="input-group">
+        <label for="input-email">
+            Email
+        </label>
+
+        <input
+            required
+            type="email"
+            name="email"
+            id="input-email"
+            placeholder="Enter your email"
+            autocomplete="email"
+        >
+    </div>
+
+    <div class="input-group">
+        <label for="input-password">
+            Password
+        </label>
+
+        <div class="password-box">
+            <input
+                required
+                type="password"
+                name="password"
+                id="input-password"
+                placeholder="Enter your password"
+                minlength="8"
+                autocomplete="new-password"
+            >
+
+            <button type="button" id="toggle-password">
+                Show
+            </button>
+        </div>
+    </div>
+
+    <div class="input-group">
+        <label for="input-confirmpassword">
+            Confirm Password
+        </label>
+
+        <input
+            required
+            type="password"
+            name="confirm-password"
+            id="input-confirmpassword"
+            placeholder="Confirm your password"
+            autocomplete="new-password"
+        >
+    </div>
+
+    <button type="submit" class="submit-btn">
+        Create Account
+    </button>
+
+    <p class="login-text">
+        Already have an account?
+        <a href="login.html">Login</a>
+    </p>
+</form>
+
+
+   
+<script src="scripts/index.js"></script>
+</body>
+</html>
